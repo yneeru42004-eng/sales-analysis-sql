@@ -1,0 +1,21 @@
+product_id,product_name,category,list_price
+1,Wireless Mouse,Electronics,799
+2,Bluetooth Speaker,Electronics,2499
+3,Headphones,Electronics,1999
+4,Power Bank,Electronics,1299
+5,Smart Watch,Electronics,3499
+6,T-Shirt,Clothing,499
+7,Jeans,Clothing,1499
+8,Hoodie,Clothing,1799
+9,Sneakers,Clothing,2999
+10,Jacket,Clothing,2499
+11,Water Bottle,Home & Kitchen,399
+12,Mixer Grinder,Home & Kitchen,3499
+13,Cookware Set,Home & Kitchen,2799
+14,Table Lamp,Home & Kitchen,999
+15,Bedsheet Set,Home & Kitchen,1299
+16,Python Basics,Books,599
+17,Data Science Guide,Books,899
+18,SQL Handbook,Books,699
+19,Notebook Pack,Books,249
+20,Fiction Bestseller,Books,399
